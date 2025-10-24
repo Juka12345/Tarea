@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vida Universitaria Saludable</title>
+  <meta name="description" content="Consejos y recursos para un estilo de vida universitario equilibrado: mente, cuerpo y estudio." />
+  <style>
+    :root{
+      --bg:#f6fbfb;
+      --card:#ffffff; /* Tarjeta */
+      --muted:#6b7276; /* Silenciado */
+      --accent:#1f8ea6; /* azul-verde calmado */
+      --radius:12px; /* Radio del borde */
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#f6fbfb 0%, #eef7f8 100%);
+      color:#0f1720;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px;}
+    header{
+      display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:18px;
+    }
+    .brand{display:flex;gap:12px;align-items:center;}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#3bb0c9);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(31,142,166,0.18)
+    }
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--accent)}
+    main{display:grid;gap:18px}
+    .hero{
+      display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:center;
+    }
+    .hero-card{
+      background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 8px 20px rgba(16,24,28,0.06)
+    }
+    .hero h1{margin:6px 0 6px 0;font-size:28px}
+    .hero p{color:var(--muted);margin:0 0 12px 0}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .quick-links{display:flex;flex-direction:column;gap:10px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(12,20,24,0.04)}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .section-title{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .section-title h2{margin:0;font-size:18px}
+    .muted{color:var(--muted);font-size:14px}
+    /* list of resources */
+    .resource{display:flex;gap:12px;align-items:flex-start}
+    .resource img{width:84px;height:64px;object-fit:cover;border-radius:8px}
+    footer{margin:18px 0 60px 0;color:var(--muted);font-size:14px;text-align:center}
+    /* contact form */
+    form{display:grid;gap:10px}
+    input[type="text"], input[type="email"], textarea{
+      padding:10px;border-radius:10px;border:1px solid #e6edf0;font-size:14px;resize:vertical;
+    }
+    button[type="submit"]{background:var(--accent);color:white;padding:10px;border-radius:10px;border:0;font-weight:700}
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr; }
+      .grid-3{grid-template-columns:1fr}
+    }
+    /* small helpers */
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:#eef9fa;color:#0b4b54;font-weight:700;font-size:12px}
+    .small{font-size:13px;color:var(--muted)}
+    .center{display:flex;align-items:center;justify-content:center}
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+    <header>
+      <div class="brand">
+        <div class="logo">VU</div>
+        <div>
+          <div style="font-weight:800">Vida Universitaria</div>
+          <div class="small">Saludable — recursos & consejos</div>
+        </div>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#mental">Salud Mental</a>
+        <a href="#alimentacion">Alimentación</a>
+        <a href="#habitos">Hábitos</a>
+        <a href="#social">Vida Social</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-card">
+          <div class="tag">Bienvenido</div>
+          <h1>Tu mente y cuerpo también estudian contigo</h1>
+          <p class="muted">Consejos prácticos para mantener el equilibrio durante la vida universitaria: manejo del estrés, nutrición, organización y actividades sociales.</p>
+          <a class="cta" href="#mental">Empieza aquí</a>
+          <hr style="margin:14px 0;border:none;border-top:1px solid #eef5f6">
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <div class="small card" style="padding:10px;border-radius:10px">Horario ejemplo</div>
+            <div class="small card" style="padding:10px;border-radius:10px">Lista de snacks</div>
+            <div class="small card" style="padding:10px;border-radius:10px">Recursos universitarios</div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin:0 0 10px 0">Recursos rápidos</h3>
+          <div class="quick-links">
+            <a href="#habitos" class="small">Organiza tu semana</a>
+            <a href="#alimentacion" class="small">Ideas de comida económica</a>
+            <a href="#social" class="small">Eventos y clubes</a>
+            <a href="#contacto" class="small">Contacta al equipo</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="mental" class="card" aria-labelledby="mental-title">
+        <div class="section-title">
+          <h2 id="mental-title">Salud Mental</h2>
+          <div class="muted">Estrategias y recursos</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 300px;gap:14px">
+          <div>
+            <article style="margin-bottom:12px">
+              <h3>Control del estrés en época de exámenes</h3>
+              <p class="muted">Respiraciones cortas, pausas activas cada 50-60 minutos y técnicas de Pomodoro ayudan a mantener la concentración sin agotar la mente.</p>
+              <ul class="small">
+                <li>Pomodoro: 25 min estudio / 5 min descanso</li>
+                <li>Pausas largas cada 4 ciclos (15-30 min)</li>
+                <li>Establecer prioridades y fijar objetivos diarios</li>
+              </ul>
+            </article>
+
+            <article>
+              <h3>Videos & guías</h3>
+              <div class="resource">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop&crop=faces" alt="Meditación">
+                <div>
+                  <strong>Meditación guiada (10 min)</strong>
+                  <p class="muted">Guía rápida para reducir ansiedad antes de un examen.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="card">
+            <strong>Consejo rápido</strong>
+            <p class="small muted">Si te sientes abrumado, habla con servicios de apoyo de tu universidad o con un compañero de confianza. Prioriza sueño y comida.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="alimentacion" class="card" aria-labelledby="alimentacion-title">
+        <div class="section-title">
+          <h2 id="alimentacion-title">Alimentación y Energía</h2>
+          <div class="muted">Recetas fáciles y económicas</div>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:12px">
+          <div class="card">
+            <h4>Snack energético</h4>
+            <p class="small muted">Yogur + avena + fruta. Rápido, nutritivo y barato.</p>
+          </div>
+          <div class="card">
+            <h4>Comida para llevar</h4>
+            <p class="small muted">Wrap de pollo / atún con vegetales. Preparación 10-15 min.</p>
+          </div>
+          <div class="card">
+            <h4>Plan semanal</h4>
+            <p class="small muted">Preparar 2 recetas base y combinarlas con ensaladas y granos.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Receta: Bowl rápido de garbanzos</h3>
+          <ol class="small muted">
+            <li>Ingredientes: garbanzos cocidos, espinaca, tomate, aceite, limón.</li>
+            <li>Preparación: mezclar y servir. Añadir especias al gusto.</li>
+            <li>Listo en 5 minutos.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="habitos" class="card" aria-labelledby="habitos-title">
+        <div class="section-title">
+          <h2 id="habitos-title">Hábitos y Productividad</h2>
+          <div class="muted">Organiza tu tiempo</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="card">
+            <h3>Ejemplo de horario equilibrado</h3>
+            <table style="width:100%;border-collapse:collapse">
+              <tr><td class="small muted">7:00 - 8:00</td><td class="small">Desayuno + rutina</td></tr>
+              <tr><td class="small muted">9:00 - 12:00</td><td class="small">Clases / estudio</td></tr>
+              <tr><td class="small muted">12:00 - 13:00</td><td class="small">Comida</td></tr>
+              <tr><td class="small muted">14:00 - 17:00</td><td class="small">Proyectos / práctica</td></tr>
+              <tr><td class="small muted">18:00 - 20:00</td><td class="small">Descanso / social</td></tr>
+              <tr><td class="small muted">21:00 - 22:30</td><td class="small">Revisión leve / dormir</td></tr>
+            </table>
+          </div>
+
+          <div class="card">
+            <h3>Herramientas útiles</h3>
+            <ul class="small muted">
+              <li>Calendario digital (Google Calendar)</li>
+              <li>To-do: Trello / Notion</li>
+              <li>Técnicas: Pomodoro, time-blocking</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="social" class="card" aria-labelledby="social-title">
+        <div class="section-title">
+          <h2 id="social-title">Vida Social Universitaria</h2>
+          <div class="muted">Conecta sin descuidarte</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="card">
+            <h3>Actividades recomendadas</h3>
+            <ul class="small muted">
+              <li>Clubes estudiantiles</li>
+              <li>Voluntariado</li>
+              <li>Eventos deportivos y culturales</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Entrevistas</h3>
+            <p class="small muted">Testimonios de estudiantes sobre cómo equilibran estudio y vida social.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="card" aria-labelledby="contacto-title">
+        <div class="section-title">
+          <h2 id="contacto-title">Contacto & Créditos</h2>
+          <div class="muted">Equipo y cómo contactarnos</div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 360px;gap:14px">
+          <div>
+            <p class="small muted">Este proyecto fue realizado por el equipo: Editor, Diseñador, Coordinador de recursos, Administrador del sitio y Comunicador.</p>
+
+            <form id="contactForm" onsubmit="return handleSubmit(event)">
+              <label class="small">Nombre</label>
+              <input type="text" id="name" placeholder="Tu nombre" required />
+              <label class="small">Correo</label>
+              <input type="email" id="email" placeholder="tu@correo.com" required />
+              <label class="small">Mensaje</label>
+              <textarea id="message" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+              <button type="submit">Enviar mensaje</button>
+            </form>
+
+            <p class="small muted" style="margin-top:10px">* Este formulario es de muestra. Para hacerlo funcional, conecta con un servicio (Formspree, Google Forms o backend propio).</p>
+          </div>
+
+          <aside class="card center" style="flex-direction:column;gap:10px">
+            <div style="font-weight:800">Compartir sitio</div>
+            <div class="small muted">Sube la liga publicada y compártela con otros equipos para retroalimentación.</div>
+            <a href="#top" class="small" style="text-decoration:underline;margin-top:8px">Volver arriba</a>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Vida Universitaria Saludable — Creado por el equipo. | Plantilla: entregable escolar
+    </footer>
+  </div>
+
+  <script>
+    // poner año automáticamente
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    // Simular envío del formulario (no envía datos a servidor)
+    function handleSubmit(e){
+      e.preventDefault();
+      // Se corrigió 'nombre' a 'name' para coincidir con el HTML
+      const name = document.getElementById('name').value.trim(); 
+      // pequeño feedback visual
+      alert('Gracias, ' + (name || 'estudiante') + '. Tu mensaje se ha registrado (simulación).');
+      // limpiar
+      e.target.reset();
+      return false;
+    }
+
+    // Smooth scroll for anchor links
+    (function(){
+      const links = document.querySelectorAll('a[href^="#"]');
+      for(const a of links){
+        a.addEventListener('click', function(ev){
+          ev.preventDefault();
+          const id = this.getAttribute('href').slice(1);
+          const el = document.getElementById(id);
+          if(el){
+            el.scrollIntoView({behavior:'smooth',block:'start'});
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
